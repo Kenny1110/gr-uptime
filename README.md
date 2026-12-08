@@ -120,3 +120,10 @@ Pour surveiller un service de plus, ajouter une entree dans `targets.json`. Rien
   CNAME et TXT de verification absents de la zone Gandi, domaine detache cote
   Railway. L'application tourne toujours. A rebasculer sur le domaine custom
   une fois celui-ci remis en service.
+
+## Surveillance des taches de fond du CRM (08/12/2026)
+
+- `CRM : base de donnees` : `/health/` repond 503 si PostgreSQL ne repond pas.
+- `CRM : taches de fond` : `/health/crons/` repond 503 si une boucle de `run_crons` (ou le processus entier) n'a pas donne signe de vie dans son delai.
+- Crons decales sur les minutes 7/22/37/52 : les crons GitHub en `*/15` sont tres souvent retardes ou sautes (94 passages en 30 jours au lieu de 2 880).
+- Limite : GitHub Actions reste un planificateur au mieux. Doubler ces verifications par un moniteur externe (UptimeRobot, Better Stack ou Healthchecks.io), qui appelle les memes URL toutes les 5 minutes.

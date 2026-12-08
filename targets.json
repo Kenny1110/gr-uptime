@@ -5,6 +5,24 @@
   "expect": 200
  },
  {
+  "name": "CRM : base de donnees",
+  "url": "https://crm.goodandright.fr/health/",
+  "expect": 200,
+  "must_contain": [
+   "\"ok\""
+  ],
+  "note": "Depuis le 08/12/2026, /health/ execute SELECT 1 et repond 503 si la base PostgreSQL ne repond pas. La page de connexion seule ne le montrait pas toujours."
+ },
+ {
+  "name": "CRM : taches de fond",
+  "url": "https://crm.goodandright.fr/health/crons/",
+  "expect": 200,
+  "must_contain": [
+   "\"ok\""
+  ],
+  "note": "Repond 503 si une des boucles de run_crons (imports Gmail, outreach, veille, signaux...) n'a pas donne signe de vie dans son delai, ou si le processus run_crons est mort. Ajoute le 08/12/2026 : avant, une panne des taches de fond passait inapercue."
+ },
+ {
   "name": "Diagnostic e-facture",
   "url": "https://diagnostic.goodandright.fr/",
   "expect": 200

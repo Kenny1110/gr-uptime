@@ -2,9 +2,11 @@ name: uptime
 
 on:
   schedule:
-    # Toutes les 15 minutes. GitHub peut retarder les crons de plusieurs minutes
-    # en periode de charge : compter 15 a 30 min entre la panne et l'alerte.
-    - cron: "*/15 * * * *"
+    # Toutes les 15 minutes, sur des minutes decalees (08/12/2026) : les crons
+    # GitHub en */15 tombent aux minutes 0/15/30/45, les plus chargees, et sont
+    # souvent retardes ou sautes (94 passages sur 2 880 attendus en 30 jours).
+    # Ne suffit pas seul : doubler par un moniteur externe (voir README).
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
