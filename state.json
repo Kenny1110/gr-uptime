@@ -2,41 +2,41 @@
   "CRM Good & Right": {
     "up": true,
     "detail": "HTTP 200",
-    "checked": "24/12/2026 16:46 UTC"
+    "checked": "24/12/2026 21:38 UTC"
   },
   "CRM : base de donnees": {
     "up": true,
     "detail": "HTTP 200, contenu conforme",
-    "checked": "24/12/2026 16:46 UTC"
+    "checked": "24/12/2026 21:38 UTC"
   },
   "CRM : taches de fond": {
     "up": true,
     "detail": "HTTP 200, contenu conforme",
-    "checked": "24/12/2026 16:46 UTC"
+    "checked": "24/12/2026 21:38 UTC"
   },
   "Diagnostic e-facture": {
     "up": true,
     "detail": "HTTP 200",
-    "checked": "24/12/2026 16:46 UTC"
+    "checked": "24/12/2026 21:38 UTC"
   },
   "Blog": {
     "up": true,
     "detail": "HTTP 200",
-    "checked": "24/12/2026 16:46 UTC"
+    "checked": "24/12/2026 21:38 UTC"
   },
   "Le Declic": {
     "up": true,
     "detail": "HTTP 200",
-    "checked": "24/12/2026 16:46 UTC"
+    "checked": "24/12/2026 21:38 UTC"
   },
   "Sitemap goodandright.fr": {
     "up": true,
     "detail": "HTTP 200, contenu conforme",
-    "checked": "24/12/2026 16:46 UTC"
+    "checked": "24/12/2026 21:38 UTC"
   },
   "robots.txt goodandright.fr": {
     "up": true,
     "detail": "HTTP 200, contenu conforme",
-    "checked": "24/12/2026 16:46 UTC"
+    "checked": "24/12/2026 21:38 UTC"
   }
 }
